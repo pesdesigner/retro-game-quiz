@@ -1,0 +1,16 @@
+services:
+  retro-game-quiz: # Mudamos o nome do serviço
+    image: postgres:16
+    container_name: retro-game-quiz # Mudamos o nome do container
+    environment:
+      - POSTGRES_DB=retro_game_db
+      - POSTGRES_USER=seu_user
+      - POSTGRES_PASSWORD=sua_senha
+    ports:
+      - "5433:5432"
+    networks:
+      - quiz-network
+
+networks:
+  quiz-network:
+    driver: bridge

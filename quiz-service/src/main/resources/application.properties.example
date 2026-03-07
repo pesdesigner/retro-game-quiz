@@ -1,0 +1,11 @@
+# Configurações de Banco de Dados (Exemplo)
+# Copie este conteúdo para um novo arquivo 'application.properties' e preencha os valores reais
+
+spring.datasource.url=jdbc:postgresql://localhost:5432/NOME_DO_SEU_BANCO
+spring.datasource.username=SEU_USUARIO
+spring.datasource.password=SUA_SENHA
+
+# Configurações do Hibernate
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
