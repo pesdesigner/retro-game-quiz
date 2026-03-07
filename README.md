@@ -1,40 +1,53 @@
-🕹️ Retro-Game Quiz (Microservice)
-Um microserviço robusto para gerenciamento de perguntas e resultados de um Quiz com temática de jogos retrô. Desenvolvido com Java 21, Spring Boot e PostgreSQL.
+🕹️ Retro-Game Quiz (Full Stack)
+Uma aplicação completa de Quiz com temática de jogos retrô, construída com arquitetura de microserviços no backend e uma interface moderna e responsiva no frontend.
 
-🚀 Funcionalidades (v1.0)
-CRUD de Questões: Cadastro, edição, listagem e exclusão de perguntas.
+🚀 Novidades da v2.0
+Frontend em React: Interface interativa inspirada em arcades clássicos (8-bits).
 
-Gerenciamento de Opções: Suporte a múltiplas escolhas usando @ElementCollection.
+Integração Completa: Comunicação via Axios com o backend Spring Boot.
 
-Sistema de Resultados: Registro de pontuação de jogadores (PlayerResult).
+Sistema de Ranking Real: Visualização dinâmica dos Top 10 recordes salvos no banco.
 
-Ranking: Endpoint para retornar o Top 10 melhores pontuações de forma ordenada.
+UX Melhorada: Fluxo contínuo desde a entrada do nome até o placar de líderes.
 
-Arquitetura Limpa: Uso de DTOs (Records) para comunicação entre camadas.
+🛠️ Tecnologias
+Backend
+Java 21 & Spring Boot 3.3.8
 
-🛠️ Tecnologias Utilizadas
-Linguagem: Java 21
+Spring Data JPA & Hibernate
 
-Framework: Spring Boot 3.4.3
+PostgreSQL 16
 
-Banco de Dados: PostgreSQL 16
+Lombok (Produtividade)
 
-Persistência: Spring Data JPA / Hibernate
+Frontend
+React (Vite)
 
-Produtividade: Lombok
+Axios (Consumo de API)
+
+CSS Moderno (Fontes Pixeladas e Neon)
 
 📋 Como Rodar o Projeto
-1. Pré-requisitos
-Java 21 (JDK) instalado.
+1. Backend (Java)
+Certifique-se de que o PostgreSQL está rodando e o banco retrogame_db foi criado.
+cd quiz-service
+mvn spring-boot:run
 
-Maven 3.x.
+2. Frontend (React)
+Em um novo terminal:
+cd quiz-ui
+npm install
+npm run dev
 
-PostgreSQL rodando localmente ou via Docker.
+Acesse http://localhost:5173 no seu navegador.
 
-2. Configuração do Banco
-Crie um banco de dados chamado retrogame_db e configure o seu arquivo src/main/resources/application.properties:
+Método,Endpoint,Função
+GET,/api/questions,Retorna as perguntas do quiz
+POST,/api/results,Salva o score do jogador
+GET,/api/results/ranking,Busca o Top 10 mundial
 
-3. Execução
-🛣️ Endpoints Principais
-Questões (/api/questions)
-Resultados e Ranking (/api/results)
+🎨 Visual
+O projeto utiliza a fonte 'Press Start 2P' para garantir a estética de videogame clássico, com botões neon e transições de estado via React.
+
+🏆 Créditos
+Desenvolvido como um projeto de estudo Full Stack, focando em integração de sistemas, persistência de dados e experiência do usuário.

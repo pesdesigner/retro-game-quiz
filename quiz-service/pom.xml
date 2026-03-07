@@ -5,13 +5,13 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.3.8</version>
+		<version>3.5.11</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.retrogamequiz</groupId>
 	<artifactId>Retro-Game-Quiz</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Retro-Game-Quiz v1.0</name>
+	<name>Retro-Game-Quiz v2.0</name>
 	<description>Retro Game Quiz project for Spring Boot</description>
 	<url/>
 	<licenses>
