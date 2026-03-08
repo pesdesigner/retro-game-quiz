@@ -1,5 +1,6 @@
 package com.retrogamequiz.Retro.Game.Quiz.controller;
 
+import com.retrogamequiz.Retro.Game.Quiz.dto.QuestionDTO;
 import com.retrogamequiz.Retro.Game.Quiz.dto.QuestionRequestDTO;
 import com.retrogamequiz.Retro.Game.Quiz.dto.QuestionResponseDTO;
 import com.retrogamequiz.Retro.Game.Quiz.model.Question;
@@ -47,6 +48,7 @@ public class QuestionController {
         novaQuestao.setDica(dto.dica());
         novaQuestao.setTipo(dto.tipo());
         novaQuestao.setOpcoes(dto.opcoes());
+        novaQuestao.setImageUrl(dto.imageUrl());
 
         Question salva = repository.save(novaQuestao);
         return ResponseEntity.status(HttpStatus.CREATED).body(new QuestionResponseDTO(salva));
@@ -54,14 +56,21 @@ public class QuestionController {
 
     // 3. ATUALIZAR (UPDATE)
     @PutMapping("/{id}")
-    public ResponseEntity<QuestionResponseDTO> atualizar(@PathVariable Long id, @RequestBody QuestionRequestDTO dto) {
-        return repository.findById(id).map(questaoExistente -> {
-            questaoExistente.setPergunta(dto.pergunta());
-            questaoExistente.setResposta(dto.resposta());
-            questaoExistente.setDica(dto.dica());
-            questaoExistente.setTipo(dto.tipo());
-            questaoExistente.setOpcoes(dto.opcoes());
-            return ResponseEntity.ok(new QuestionResponseDTO(repository.save(questaoExistente)));
+    public ResponseEntity<Question> updateQuestion(@PathVariable Long id, @RequestBody QuestionDTO dto) {
+        return repository.findById(id).map(q -> {
+            q.setPergunta(dto.getPergunta());
+            q.setDica(dto.getDica());
+            q.setTipo(dto.getTipo());
+            q.setImageUrl(dto.getImageUrl());
+            q.setOpcoes(dto.getOpcoes());
+
+            // Lógica de negócio: Juntar as respostas com vírgula
+            if (dto.getRespostasCorretas() != null) {
+                q.setResposta(String.join(",", dto.getRespostasCorretas()));
+            }
+
+            Question updated = repository.save(q);
+            return ResponseEntity.ok(updated);
         }).orElse(ResponseEntity.notFound().build());
     }
 
@@ -73,6 +82,28 @@ public class QuestionController {
         }
         repository.deleteById(id);
         return ResponseEntity.noContent().build();
+    }
+
+    @PostMapping("/bulk")
+    public ResponseEntity<String> bulkCreate(@RequestBody List<QuestionDTO> dtos) {
+        List<Question> entities = dtos.stream().map(dto -> {
+            Question q = new Question();
+            q.setPergunta(dto.getPergunta());
+            q.setDica(dto.getDica());
+            q.setTipo(dto.getTipo());
+            q.setImageUrl(dto.getImageUrl());
+            q.setOpcoes(dto.getOpcoes());
+
+            // Lógica de negócio: Juntar as respostas com vírgula
+            if (dto.getRespostasCorretas() != null) {
+                q.setResposta(String.join(",", dto.getRespostasCorretas()));
+            }
+
+            return q;
+        }).toList();
+
+        repository.saveAll(entities);
+        return ResponseEntity.ok("Questões importadas com sucesso!");
     }
 
 

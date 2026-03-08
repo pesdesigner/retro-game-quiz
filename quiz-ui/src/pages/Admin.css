@@ -1,0 +1,127 @@
+/* Container Principal */
+.admin-container {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.admin-title {
+    color: #ffcc00;
+}
+
+/* Formulário */
+.admin-form {
+    border: 2px solid #444;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #111;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-form input, 
+.admin-form select {
+    margin-bottom: 10px;
+    padding: 10px;
+    background: #222;
+    color: #fff;
+    border: 1px solid #444;
+    width: 100%;
+}
+
+.label-tipo {
+    font-size: 0.6rem;
+    color: #ffcc00;
+    margin-top: 10px;
+}
+
+/* Listagem de Questões */
+.section-title {
+    font-size: 0.9rem;
+    color: #ff00ff;
+    border-bottom: 1px solid #ff00ff;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+.question-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #333;
+    gap: 15px;
+}
+
+.question-text {
+    font-size: 0.75rem;
+    text-align: left;
+    line-height: 1.4;
+    flex: 1;
+    word-break: break-word;
+}
+
+.question-id {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+.question-meta {
+    color: #666;
+    margin-left: 10px;
+    font-size: 0.6rem;
+}
+
+/* Botões */
+.button-group {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.btn-action {
+    padding: 6px 12px;
+    font-size: 0.6rem;
+    background: transparent;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+    min-width: 70px;
+}
+
+.btn-edit {
+    color: #00ccff;
+    border: 1px solid #00ccff;
+}
+
+.btn-edit:hover {
+    background: rgba(0, 204, 255, 0.1);
+}
+
+.btn-delete {
+    color: red;
+    border: 1px solid red;
+}
+
+.btn-delete:hover {
+    background: rgba(255, 0, 0, 0.1);
+}
+
+.btn-save {
+    background-color: #00cc44;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-cancel {
+    background: transparent;
+    color: red;
+    border: 1px solid red;
+    padding: 10px;
+    cursor: pointer;
+    margin-top: 5px;
+}

@@ -11,7 +11,7 @@
 	<groupId>com.retrogamequiz</groupId>
 	<artifactId>Retro-Game-Quiz</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Retro-Game-Quiz v2.0</name>
+	<name>Retro-Game-Quiz v3.0</name>
 	<description>Retro Game Quiz project for Spring Boot</description>
 	<url/>
 	<licenses>
@@ -43,11 +43,6 @@
 			<groupId>org.postgresql</groupId>
 			<artifactId>postgresql</artifactId>
 			<scope>runtime</scope>
-		</dependency>
-		<dependency>
-			<groupId>org.projectlombok</groupId>
-			<artifactId>lombok</artifactId>
-			<optional>true</optional>
 		</dependency>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>

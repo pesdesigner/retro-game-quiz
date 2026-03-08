@@ -1,34 +1,44 @@
 package com.retrogamequiz.Retro.Game.Quiz.model;
 
 import jakarta.persistence.*;
-import lombok.*;
-
 import java.util.List;
-
 @Entity
-@NoArgsConstructor
-@AllArgsConstructor
-@Builder // Ajuda muito na hora de criar perguntas em testes
+@Table(name = "question")
 public class Question {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false, length = 500) // Perguntas podem ser longas
+    @Column(nullable = false, length = 500)
     private String pergunta;
 
     @Column(nullable = false)
-    private String resposta; // A resposta correta
+    private String resposta;
 
     private String dica;
 
-    private String tipo; // Ex: "EASY", "HARD" ou "MULTIPLATFORM"
+    private String tipo;
 
     @ElementCollection
     @CollectionTable(name = "question_options", joinColumns = @JoinColumn(name = "question_id"))
     @Column(name = "option_text")
     private List<String> opcoes;
+    private String imageUrl;
+
+    // 1. CONSTRUTOR VAZIO (Essencial para o Hibernate carregar as perguntas do banco)
+    public Question() {
+    }
+
+    // 2. CONSTRUTOR COMPLETO (Caso você queira instanciar perguntas no seu código)
+    public Question(Long id, String pergunta, String resposta, String dica, String tipo, List<String> opcoes) {
+        this.id = id;
+        this.pergunta = pergunta;
+        this.resposta = resposta;
+        this.dica = dica;
+        this.tipo = tipo;
+        this.opcoes = opcoes;
+    }
 
     public Long getId() {
         return id;
@@ -77,4 +87,7 @@ public class Question {
     public void setOpcoes(List<String> opcoes) {
         this.opcoes = opcoes;
     }
+
+    public String getImageUrl() { return imageUrl; }
+    public void setImageUrl(String imageUrl) { this.imageUrl = imageUrl; }
 }

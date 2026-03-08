@@ -7,6 +7,7 @@ public record QuestionRequestDTO(
         String resposta,
         String dica,
         String tipo,
-        List<String> opcoes
+        List<String> opcoes,
+        String imageUrl
 ) {
 }

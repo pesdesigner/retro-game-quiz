@@ -1,7 +1,7 @@
 🕹️ Retro-Game Quiz (Full Stack)
 Uma aplicação completa de Quiz com temática de jogos retrô, construída com arquitetura de microserviços no backend e uma interface moderna e responsiva no frontend.
 
-🚀 Novidades da v2.0
+🚀 Novidades da v3.0
 Frontend em React: Interface interativa inspirada em arcades clássicos (8-bits).
 
 Integração Completa: Comunicação via Axios com o backend Spring Boot.

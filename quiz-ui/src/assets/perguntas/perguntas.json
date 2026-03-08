@@ -1,0 +1,59 @@
+[
+  {
+    "pergunta": "Qual o console original do Super Mario Bros?",
+    "respostasCorretas": ["NES"],
+    "dica": "Lançado em 1985",
+    "tipo": "ALTERNATIVA",
+    "opcoes": ["Atari", "NES", "Master System", "Game Gear"],
+    "imageUrl": "https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3OXFhdWphbmI0ZHZzY245djZid2M1dDU4am96a2Uxd3BycWZ3cGV3dSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/4Iepymq5msMg/giphy.gif"
+  },
+  {
+    "pergunta": "Quem é o mascote da SEGA?",
+    "respostasCorretas": ["Sonic"],
+    "dica": "Será um porco espinho?",
+    "tipo": "ALTERNATIVA",
+    "opcoes": ["Mario", "Alex Kidd", "Sonic", "Tails"],
+    "imageUrl": "https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aThuMjRjdzB3eGIzMmxrNXloYmE4NDJ6aHA5NDRmbGpzd2s2Y3p1ZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/ErizhSwfQlDItcJpzw/giphy.gif"
+  },
+  {
+    "pergunta": "Qual o console original do Sonic?",
+    "respostasCorretas": ["Master System"],
+    "dica": "Lançado em 1985",
+    "tipo": "ALTERNATIVA",
+    "opcoes": ["Mega drive", "NES", "Master System", "Game Gear"],
+    "imageUrl": "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMXQydmM3cWU5bWVjM24zZ2pqdG9rMXhpMDZuMnVhNmM5MzdsYmI1ayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/PnDvC2sOfqK0jqp2Hs/giphy.gif"
+  },
+  {
+    "pergunta": "Quais destes personagens aparecem em Street Fighter 6 e God of War (2018/Ragnarok), respectivamente?",
+    "respostasCorretas": ["Luke", "Kratos"],
+    "dica": "Um é o novo rosto da Capcom, o outro é o Fantasma de Esparta.",
+    "tipo": "MULTIPLA",
+    "opcoes": ["Luke", "Kratos", "Ryu", "Atreus"],
+    "imageUrl": "https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3YmplbjZ3Nmxyb3VwMnh0eTM3YTYyMWxyZXNmOWN5dXhmNmR6eWc0diZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/JjHPjbsaYtg2I/giphy.gif"
+  },
+  {
+    "pergunta": "Qual destes consoles foi o primeiro a utilizar CDs como mídia principal?",
+    "respostasCorretas": ["PlayStation"],
+    "dica": "Lançado pela Sony em 1994.",
+    "tipo": "ALTERNATIVA",
+    "imageUrl": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZGRkejllMng0czgzNnN3b2o4cDg0MWI4bmE1MmsyOGF6cXVjZWQ5OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/y0NFayaBeiWEU/giphy.gif",
+    "opcoes": ["Super Nintendo", "PlayStation", "Mega Drive", "Nintendo 64"]
+  },
+  {
+    "pergunta": "Quais destes jogos são da franquia 'Metroidvania' original?",
+    "respostasCorretas": ["Castlevania: Symphony of the Night", "Metroid Dread"],
+    "dica": "O gênero leva o nome dessas duas séries.",
+    "tipo": "MULTIPLA",
+    "imageUrl": "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZThnbG9sb3dwdTZvOTZ2cGx6ZTh6bXd0c2M1aXIxazNsYnNxbTgxbiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/V1wiixQS9Nuw0/giphy.gif",
+    "opcoes": ["Castlevania: Symphony of the Night", "Metroid Dread", "Street Fighter 6", "God of War"]
+  },
+  {
+    "pergunta": "Qual empresa desenvolveu o console 'Dreamcast'?",
+    "respostasCorretas": ["SEGA"],
+    "dica": "Foi o último console fabricado por eles.",
+    "tipo": "ALTERNATIVA",
+    "imageUrl": "https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3MmFsM21tY3plNTB5ZHpnYmE4amliOGh5cXljcWh3MXRjMTN5YnpmZSZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/3orif1z2AIUOjH3X1u/giphy.gif",
+    "opcoes": ["Sony", "Nintendo", "SEGA", "Microsoft"]
+  }
+
+]

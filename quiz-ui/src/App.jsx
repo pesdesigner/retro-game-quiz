@@ -4,6 +4,7 @@ import Quiz from './pages/Quiz';
 import api from './services/api';
 import Ranking from './pages/Ranking';
 import './App.css';
+import Admin from './pages/Admin';
 
 function App() {
   const [playerName, setPlayerName] = useState('');
@@ -11,6 +12,8 @@ function App() {
   const [gameOver, setGameOver] = useState(false);
   const [finalScore, setFinalScore] = useState(0);
   const [showRanking, setShowRanking] = useState(false);
+
+  const isAdmin = window.location.pathname === '/admin';
 
   const handleStartGame = (name) => {
     setPlayerName(name);
@@ -34,8 +37,13 @@ function App() {
   };
 
   return (
+
     <div className="App">
-      {!gameStarted && !gameOver && <Home onStart={handleStartGame} />}
+    {isAdmin ? (
+      <Admin />
+    ) : (
+      <>
+              {!gameStarted && !gameOver && <Home onStart={handleStartGame} />}
 
       {gameStarted && !gameOver && (
         <Quiz playerName={playerName} onFinish={handleFinishQuiz} />
@@ -62,7 +70,10 @@ function App() {
           )}
         </div>
       )}
-    </div>
+      </>
+    )}
+  </div>
+
   );
 }
 

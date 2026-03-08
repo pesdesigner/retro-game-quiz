@@ -1,14 +1,10 @@
 package com.retrogamequiz.Retro.Game.Quiz.model;
 
 import jakarta.persistence.*;
-import lombok.*;
-
 import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "player_results")
-@NoArgsConstructor // Necessário para o Hibernate
-@AllArgsConstructor // Útil para criar objetos rapidamente
 public class PlayerResult {
 
     @Id
@@ -18,8 +14,18 @@ public class PlayerResult {
     private String playerName;
     private Integer score;
 
-    @Builder.Default // Se usar @Builder, garante que o valor inicial seja respeitado
     private LocalDateTime playedAt = LocalDateTime.now();
+
+    public PlayerResult() {
+    }
+
+    // 2. CONSTRUTOR COMPLETO (Para seu uso no código)
+    public PlayerResult(Long id, String playerName, Integer score, LocalDateTime playedAt) {
+        this.id = id;
+        this.playerName = playerName;
+        this.score = score;
+        this.playedAt = playedAt;
+    }
 
     public Long getId() {
         return id;

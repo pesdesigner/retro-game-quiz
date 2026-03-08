@@ -9,7 +9,8 @@ public record QuestionResponseDTO(
         String resposta,
         String dica,
         String tipo,
-        List<String> opcoes
+        List<String> opcoes,
+        String imageUrl
 ) {
     // Construtor compacto para converter a Entity para o DTO
     public QuestionResponseDTO(Question question) {
@@ -19,7 +20,8 @@ public record QuestionResponseDTO(
                 question.getResposta(),
                 question.getDica(),
                 question.getTipo(),
-                question.getOpcoes()
+                question.getOpcoes(),
+                question.getImageUrl()
         );
     }
 }
